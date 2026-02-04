@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: pricing-engine
+  datasource:
+    url: jdbc:mysql://localhost:3306/pricing_engine?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: pricing_user
+    password: pricing_password
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        format_sql: true
+    open-in-view: false
+
+server:
+  port: 8080
